@@ -64,7 +64,7 @@ jobs:
 
       with:
 
-        node-version: '24'
+        node-version: '22'
 
     - name: 4. Executando a aplicação
 
